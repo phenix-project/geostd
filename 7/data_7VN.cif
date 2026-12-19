@@ -20,13 +20,14 @@ _chem_comp.desc_level
 _chem_comp.initial_date
 _chem_comp.modified_date
 _chem_comp.source
- 7VN  7VN  '(2S)-2-cyclopentyl-2-(methylamino)ethanoic acid'  L-peptide  24  10  .  2023-10-03  2023-10-30
+ 7VN  7VN  '(2S)-2-cyclopentyl-2-(methylamino)ethanoic acid'  L-peptide  23  10  .  2023-10-03  2023-10-30
 ;
 Directly from eLBOW using geometry from QM method PBEh-3c with CPCM solvent model
 Validated by Mogul as OK
 Added dihedrals for adding hydrogens : 2023-10-30
 Updated atom names : 2026-11-25
 Removed OXT atom : 2026-11-26
+Removed H2 atom : 2026-12-18
 ;
 
 data_comp_7VN
@@ -50,7 +51,6 @@ _chem_comp_atom.z
  7VN  CD1  C  CH2   0  -0.445  -15.2320  -13.9665  43.6019
  7VN  CD2  C  CH2   0  -0.437  -15.0590  -12.4793  43.2893
  7VN  CN   C  CH3   0  -0.522  -19.6444  -10.9104  42.5685
- 7VN  H    H  HNH1  0   0.340  -18.5534  -11.6562  41.0476
  7VN  HA   H  HCH1  0   0.194  -18.3467  -13.8448  41.5862
  7VN  H5   H  HCH1  0   0.210  -17.7132  -12.2625  44.0965
  7VN  H6   H  HCH2  0   0.219  -17.0161  -14.3327  44.8214
@@ -83,7 +83,6 @@ _chem_comp_bond.value_dist_neutron
  7VN  CD2  CD1  single  1.530  0.020  1.530
  7VN  CB   CG1  single  1.546  0.020  1.546
  7VN  CD1  CG1  single  1.542  0.020  1.542
- 7VN  N    H    single  0.860  0.020  0.860
  7VN  CA   HA   single  0.970  0.020  1.090
  7VN  CB   H5   single  0.970  0.020  1.090
  7VN  CG1  H6   single  0.970  0.020  1.090
@@ -105,8 +104,6 @@ _chem_comp_angle.atom_id_2
 _chem_comp_angle.atom_id_3
 _chem_comp_angle.value_angle
 _chem_comp_angle.value_angle_esd
- 7VN  H    N    CN   108.54  3.000
- 7VN  H    N    CA   114.00  3.000
  7VN  CN   N    CA   115.82  3.000
  7VN  CA   C    O    120.80  1.700
  7VN  HA   CA   CB   106.80  3.000
@@ -162,27 +159,26 @@ _chem_comp_tor.atom_id_4
 _chem_comp_tor.value_angle
 _chem_comp_tor.value_angle_esd
 _chem_comp_tor.period
- 7VN  Var_01  CD1  CD2  CG2  CB     42.24     30.0   1
- 7VN  Var_02  CD2  CD1  CG1  CB     13.02     30.0   1
- 7VN  Var_03  CG2  CD2  CD1  CG1   -33.94     30.0   1
- 7VN  Var_04  H12  CD2  CG2  CB    164.96     30.0   1
- 7VN  Var_05  H13  CD2  CG2  CB    -75.17     30.0   1
- 7VN  Var_06  H10  CD1  CG1  CB   -104.67     30.0   1
- 7VN  Var_07  H11  CD1  CG1  CB    136.23     30.0   1
- 7VN  Var_08  H12  CD2  CD1  CG1  -156.98     30.0   1
- 7VN  Var_09  H13  CD2  CD1  CG1    82.95     30.0   1
- 7VN  Var_10  H10  CD1  CD2  CG2    84.30     30.0   1
- 7VN  Var_11  H11  CD1  CD2  CG2  -157.16     30.0   1
- 7VN  Var_12  H8   CG2  CD2  CD1   164.86     30.0   1
- 7VN  Var_13  H9   CG2  CD2  CD1   -75.70     30.0   1
- 7VN  Var_14  H6   CG1  CD1  CD2  -108.09     30.0   1
- 7VN  Var_15  H7   CG1  CD1  CD2   133.85     30.0   1
- 7VN  Var_16  H14  CN   N    CA    177.49     30.0   3
- 7VN  Var_17  H15  CN   N    CA    -65.00     30.0   3
- 7VN  Var_18  H16  CN   N    CA     56.89     30.0   3
- 7VN  Var_19  H5   CB   CG1  CD1  -101.75     30.0   1
- 7VN  Var_20  HA   CA   CB   CG1   -55.85     30.0   2
- 7VN  Var_21  C    CA   N    H    170.000  180.000  72
+ 7VN  Var_01  CD1  CD2  CG2  CB     42.24  30.0  1
+ 7VN  Var_02  CD2  CD1  CG1  CB     13.02  30.0  1
+ 7VN  Var_03  CG2  CD2  CD1  CG1   -33.94  30.0  1
+ 7VN  Var_04  H12  CD2  CG2  CB    164.96  30.0  1
+ 7VN  Var_05  H13  CD2  CG2  CB    -75.17  30.0  1
+ 7VN  Var_06  H10  CD1  CG1  CB   -104.67  30.0  1
+ 7VN  Var_07  H11  CD1  CG1  CB    136.23  30.0  1
+ 7VN  Var_08  H12  CD2  CD1  CG1  -156.98  30.0  1
+ 7VN  Var_09  H13  CD2  CD1  CG1    82.95  30.0  1
+ 7VN  Var_10  H10  CD1  CD2  CG2    84.30  30.0  1
+ 7VN  Var_11  H11  CD1  CD2  CG2  -157.16  30.0  1
+ 7VN  Var_12  H8   CG2  CD2  CD1   164.86  30.0  1
+ 7VN  Var_13  H9   CG2  CD2  CD1   -75.70  30.0  1
+ 7VN  Var_14  H6   CG1  CD1  CD2  -108.09  30.0  1
+ 7VN  Var_15  H7   CG1  CD1  CD2   133.85  30.0  1
+ 7VN  Var_16  H14  CN   N    CA    177.49  30.0  3
+ 7VN  Var_17  H15  CN   N    CA    -65.00  30.0  3
+ 7VN  Var_18  H16  CN   N    CA     56.89  30.0  3
+ 7VN  Var_19  H5   CB   CG1  CD1  -101.75  30.0  1
+ 7VN  Var_20  HA   CA   CB   CG1   -55.85  30.0  2
 
 loop_
 _chem_comp_chir.comp_id

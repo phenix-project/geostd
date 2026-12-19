@@ -20,12 +20,14 @@ _chem_comp.desc_level
 _chem_comp.initial_date
 _chem_comp.modified_date
 _chem_comp.source
- PRQ  PRQ  '(3S)-3-amino-3-(2-nitrophenyl)propanoic acid'  L-peptide  25  15  .  2022-03-23  2023-10-30
+ PRQ  PRQ  '(3S)-3-amino-3-(2-nitrophenyl)propanoic acid'  L-peptide  22  14  .  2022-03-23  2023-10-30
 ;
 Directly from eLBOW using geometry from QM method PBEh-3c with CPCM solvent model
 Validated by Mogul as GRAND
 Added dihedrals for adding hydrogens : 2026-11-26
 Updated atom names : 2026-12-18
+Removed H2 atom : 2026-12-18
+Removed OXT atom : 2026-12-18
 ;
 
 data_comp_PRQ
@@ -53,13 +55,10 @@ _chem_comp_atom.z
  PRQ  NAN   N  N      1   0.317  26.4467  -21.2875  28.2663
  PRQ  OAD   O  O     -1  -0.361  26.7898  -20.1748  28.5853
  PRQ  OAC   O  O      0  -0.358  26.4466  -21.7144  27.1391
- PRQ  OXT   O  OH1    0  -0.591  23.0836  -17.6671  30.8488
  PRQ  HAJ1  H  HCH2   0   0.297  24.9648  -19.5041  30.4278
  PRQ  HAJ2  H  HCH2   0   0.288  23.6157  -20.0790  31.3720
- PRQ  HXT   H  HOH1   0   0.481  22.6214  -16.8822  30.5169
  PRQ  HA    H  HCH1   0   0.262  24.0022  -20.6916  28.4022
  PRQ  H     H  HNH2   0   0.350  21.9808  -21.5637  30.2713
- PRQ  H2    H  HNH2   0   0.362  21.8309  -20.9236  28.7947
  PRQ  HAH   H  HCR6   0   0.262  23.4032  -22.9750  31.2761
  PRQ  HAF   H  HCR6   0   0.272  24.9947  -24.6535  32.0579
  PRQ  HAG   H  HCR6   0   0.275  27.2700  -24.7790  31.0797
@@ -75,7 +74,6 @@ _chem_comp_bond.value_dist_esd
 _chem_comp_bond.value_dist_neutron
  PRQ  O    C     double    1.206  0.020  1.206
  PRQ  C    CAJ   single    1.506  0.020  1.506
- PRQ  C    OXT   single    1.327  0.020  1.327
  PRQ  CAJ  CA    single    1.534  0.020  1.534
  PRQ  CA   N     single    1.451  0.020  1.451
  PRQ  CA   CAK   single    1.517  0.020  1.517
@@ -90,10 +88,8 @@ _chem_comp_bond.value_dist_neutron
  PRQ  NAN  OAC   double    1.205  0.020  1.205
  PRQ  CAJ  HAJ1  single    0.970  0.020  1.090
  PRQ  CAJ  HAJ2  single    0.970  0.020  1.090
- PRQ  OXT  HXT   single    0.850  0.020  0.980
  PRQ  CA   HA    single    0.970  0.020  1.090
  PRQ  N    H     single    0.890  0.020  1.040
- PRQ  N    H2    single    0.890  0.020  1.040
  PRQ  CAH  HAH   single    0.930  0.020  1.080
  PRQ  CAF  HAF   single    0.930  0.020  1.080
  PRQ  CAG  HAG   single    0.930  0.020  1.080
@@ -106,8 +102,6 @@ _chem_comp_angle.atom_id_2
 _chem_comp_angle.atom_id_3
 _chem_comp_angle.value_angle
 _chem_comp_angle.value_angle_esd
- PRQ  OXT   C    CAJ   111.76  3.000
- PRQ  OXT   C    O     123.22  3.000
  PRQ  CAJ   C    O     124.99  3.000
  PRQ  HAJ2  CAJ  HAJ1  105.69  3.000
  PRQ  HAJ2  CAJ  CA    110.10  3.000
@@ -121,8 +115,6 @@ _chem_comp_angle.value_angle_esd
  PRQ  HA    CA   CAJ   108.50  3.000
  PRQ  CAK   CA   CAJ   108.40  3.000
  PRQ  N     CA   CAJ   114.31  3.000
- PRQ  H2    N    H     106.00  3.000
- PRQ  H2    N    CA    109.28  3.000
  PRQ  H     N    CA    110.97  3.000
  PRQ  CAL   CAK  CAH   116.14  3.000
  PRQ  CAL   CAK  CA    123.05  3.000
@@ -145,7 +137,6 @@ _chem_comp_angle.value_angle_esd
  PRQ  OAC   NAN  OAD   125.00  3.000
  PRQ  OAC   NAN  CAL   117.28  3.000
  PRQ  OAD   NAN  CAL   117.71  3.000
- PRQ  HXT   OXT  C     110.10  3.000
 
 loop_
 _chem_comp_tor.comp_id
@@ -172,12 +163,10 @@ _chem_comp_tor.period
  PRQ  Var_03    HAI   CAI  CAL  CAK   180.00  10.0  1
  PRQ  Var_04    HAG   CAG  CAF  CAH   180.00  10.0  1
  PRQ  Var_05    HAH   CAH  CAF  CAG   180.00  10.0  1
- PRQ  Var_06    HXT   OXT  C    O       0.00  10.0  1
  PRQ  Var_07    HA    CA   CAK  CAH  -155.92  30.0  2
  PRQ  Var_08    HAJ1  CAJ  CA   CAK    51.35  30.0  1
  PRQ  Var_09    HAJ2  CAJ  CA   CAK   -65.26  30.0  1
  PRQ  Var_10    H     N    CA   CAK    81.49  30.0  3
- PRQ  Var_11    H2    N    CA   CAK  -161.97  30.0  3
 
 loop_
 _chem_comp_chir.comp_id
@@ -213,6 +202,4 @@ _chem_comp_plane_atom.dist_esd
  PRQ  plan-3  O    0.020
  PRQ  plan-3  C    0.020
  PRQ  plan-3  CAJ  0.020
- PRQ  plan-3  OXT  0.020
- PRQ  plan-3  HXT  0.020
 

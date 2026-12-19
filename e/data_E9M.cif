@@ -20,12 +20,13 @@ _chem_comp.desc_level
 _chem_comp.initial_date
 _chem_comp.modified_date
 _chem_comp.source
- E9M  E9M  'N-methyl-L-tryptophan    '  L-peptide  28  15  .  2019-03-22  2023-10-30
+ E9M  E9M  'N-methyl-L-tryptophan    '  L-peptide  27  15  .  2019-03-22  2023-10-30
 ;
 Directly from eLBOW using geometry from QM method PBEh-3c with CPCM solvent model
 Validated by Mogul as GRAND
 Added dihedrals for adding hydrogens : 2026-11-26
 Removed OXT atom : 2026-11-26
+Removed H2 atom : 2026-12-18
 ;
 
 data_comp_E9M
@@ -54,7 +55,6 @@ _chem_comp_atom.z
  E9M  CZ2  C  CR16  0  -0.306  -6.5931   1.5754  5.8789
  E9M  CH2  C  CR16  0  -0.283  -6.5002   2.5151  4.8699
  E9M  CN2  C  CH3   0  -0.529  -3.7045  -4.3175  4.0325
- E9M  H    H  HNH1  0   0.337  -5.0588  -2.8321  3.8794
  E9M  HA   H  HCH1  0   0.216  -3.9480  -1.3572  2.4841
  E9M  HD1  H  HCR5  0   0.273  -4.2258  -2.2161  6.8150
  E9M  HB3  H  HCH2  0   0.226  -2.2457  -2.0539  4.9201
@@ -92,7 +92,6 @@ _chem_comp_bond.value_dist_neutron
  E9M  CE2  CZ2  aromatic  1.395  0.020  1.395
  E9M  CE2  NE1  aromatic  1.363  0.020  1.363
  E9M  CD1  NE1  aromatic  1.370  0.020  1.370
- E9M  N    H    single    0.860  0.020  0.860
  E9M  CA   HA   single    0.970  0.020  0.970
  E9M  CD1  HD1  single    0.930  0.020  1.080
  E9M  CB   HB3  single    0.970  0.020  1.090
@@ -113,8 +112,6 @@ _chem_comp_angle.atom_id_2
 _chem_comp_angle.atom_id_3
 _chem_comp_angle.value_angle
 _chem_comp_angle.value_angle_esd
- E9M  H    N    CN2  108.64  3.000
- E9M  H    N    CA   114.00  3.000
  E9M  CN2  N    CA   115.18  3.000
  E9M  HA   CA   CB   109.00  3.000
  E9M  HA   CA   C    109.00  3.000
@@ -173,36 +170,35 @@ _chem_comp_tor.atom_id_4
 _chem_comp_tor.value_angle
 _chem_comp_tor.value_angle_esd
 _chem_comp_tor.period
- E9M  CONST_01  CZ3  CE3  CD2  CG    180.00   0.0  0
- E9M  CONST_02  CZ2  CE2  CD2  CG    180.00   0.0  0
- E9M  CONST_03  NE1  CE2  CD2  CG      0.00   0.0  0
- E9M  CONST_04  CE2  NE1  CD1  CG      0.00   0.0  0
- E9M  CONST_05  CE3  CD2  CG   CD1   180.00   0.0  0
- E9M  CONST_06  CE2  CD2  CG   CD1     0.00   0.0  0
- E9M  CONST_07  CD2  CE2  NE1  CD1     0.00   0.0  0
- E9M  CONST_08  CZ2  CE2  NE1  CD1   180.00   0.0  0
- E9M  CONST_09  CH2  CZ3  CE3  CD2     0.00   0.0  0
- E9M  CONST_10  NE1  CD1  CG   CD2     0.00   0.0  0
- E9M  CONST_11  CH2  CZ2  CE2  CD2     0.00   0.0  0
- E9M  CONST_12  CZ3  CE3  CD2  CE2     0.00   0.0  0
- E9M  CONST_13  CZ3  CH2  CZ2  CE2     0.00   0.0  0
- E9M  CONST_14  CZ2  CH2  CZ3  CE3     0.00   0.0  0
- E9M  CONST_15  CZ2  CE2  CD2  CE3     0.00   0.0  0
- E9M  CONST_16  NE1  CE2  CD2  CE3   180.00   0.0  0
- E9M  CONST_17  CH2  CZ2  CE2  NE1   180.00   0.0  0
- E9M  CONST_18  CB   CG   CD2  CE2   180.00   0.0  0
- E9M  CONST_19  CE3  CD2  CG   CB      0.00   0.0  0
- E9M  CONST_20  NE1  CD1  CG   CB    180.00   0.0  0
- E9M  Var_01    CD2  CG   CB   CA    -76.04  30.0  2
- E9M  Var_02    HN3  CN2  N    CA    175.21  30.0  3
- E9M  Var_03    HE3  CE3  CD2  CG      0.00  10.0  1
- E9M  Var_04    HE1  NE1  CD1  CG    180.00  10.0  1
- E9M  Var_05    HZ3  CZ3  CE3  CD2   180.00  10.0  1
- E9M  Var_06    HD1  CD1  CG   CD2   180.00  10.0  1
- E9M  Var_07    HZ2  CZ2  CE2  CD2   180.00  10.0  1
- E9M  Var_08    HH2  CH2  CZ2  CE2   180.00  10.0  1
- E9M  Var_09    HA   CA   CB   CG     57.77  30.0  1
- E9M  Var_10    H    N    CA   C    -175.12  30.0  3
+ E9M  CONST_01  CZ3  CE3  CD2  CG   180.00   0.0  0
+ E9M  CONST_02  CZ2  CE2  CD2  CG   180.00   0.0  0
+ E9M  CONST_03  NE1  CE2  CD2  CG     0.00   0.0  0
+ E9M  CONST_04  CE2  NE1  CD1  CG     0.00   0.0  0
+ E9M  CONST_05  CE3  CD2  CG   CD1  180.00   0.0  0
+ E9M  CONST_06  CE2  CD2  CG   CD1    0.00   0.0  0
+ E9M  CONST_07  CD2  CE2  NE1  CD1    0.00   0.0  0
+ E9M  CONST_08  CZ2  CE2  NE1  CD1  180.00   0.0  0
+ E9M  CONST_09  CH2  CZ3  CE3  CD2    0.00   0.0  0
+ E9M  CONST_10  NE1  CD1  CG   CD2    0.00   0.0  0
+ E9M  CONST_11  CH2  CZ2  CE2  CD2    0.00   0.0  0
+ E9M  CONST_12  CZ3  CE3  CD2  CE2    0.00   0.0  0
+ E9M  CONST_13  CZ3  CH2  CZ2  CE2    0.00   0.0  0
+ E9M  CONST_14  CZ2  CH2  CZ3  CE3    0.00   0.0  0
+ E9M  CONST_15  CZ2  CE2  CD2  CE3    0.00   0.0  0
+ E9M  CONST_16  NE1  CE2  CD2  CE3  180.00   0.0  0
+ E9M  CONST_17  CH2  CZ2  CE2  NE1  180.00   0.0  0
+ E9M  CONST_18  CB   CG   CD2  CE2  180.00   0.0  0
+ E9M  CONST_19  CE3  CD2  CG   CB     0.00   0.0  0
+ E9M  CONST_20  NE1  CD1  CG   CB   180.00   0.0  0
+ E9M  Var_01    CD2  CG   CB   CA   -76.04  30.0  2
+ E9M  Var_02    HN3  CN2  N    CA   175.21  30.0  3
+ E9M  Var_03    HE3  CE3  CD2  CG     0.00  10.0  1
+ E9M  Var_04    HE1  NE1  CD1  CG   180.00  10.0  1
+ E9M  Var_05    HZ3  CZ3  CE3  CD2  180.00  10.0  1
+ E9M  Var_06    HD1  CD1  CG   CD2  180.00  10.0  1
+ E9M  Var_07    HZ2  CZ2  CE2  CD2  180.00  10.0  1
+ E9M  Var_08    HH2  CH2  CZ2  CE2  180.00  10.0  1
+ E9M  Var_09    HA   CA   CB   CG    57.77  30.0  1
 
 loop_
 _chem_comp_chir.comp_id
